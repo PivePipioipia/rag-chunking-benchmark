@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# NLTK Data (optional - có thể commit nếu muốn)
+nltk_data/
+
+# Model cache
+.cache/
+models/
+*.pkl
+*.pickle
+
+# Benchmark outputs (có thể bỏ comment nếu muốn track results)
+benchmark_results/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+logs/
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Sentence Transformers cache
+sentence_transformers/
+
+# spaCy models (large files)
+en_core_web_sm/
+en_core_web_md/
+en_core_web_lg/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
